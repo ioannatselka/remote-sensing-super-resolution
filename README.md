@@ -19,6 +19,7 @@ This project uses the NWPU-RESISC45 dataset — 31,500 RGB images (256×256), 45
 
 ## Project Structure
 
+Models were trained for 100 epochs, which was sufficient for convergence of shallower models.
 
 ## How to Run
 
