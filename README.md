@@ -2,6 +2,10 @@
 
 A PyTorch implementation of Single Image Super-Resolution using multiple SR models adapted for remote sensing imagery. This project compares eight SR architectures — SRCNN, FSRCNN, VDSR, SRResNet, EDSR, RCAN, Real ESRGAN, and HAT — on satellite/aerial RGB images.
 
+<img width="1415" height="497" alt="airplane_416_comparison" src="https://github.com/user-attachments/assets/ec94f74a-2f04-4a4e-845a-5996367d10e3" />
+
+
+
 ## Dataset
 This project uses the NWPU-RESISC45 dataset — 31,500 RGB images (256×256), 45 classes, 700 images per class. Spatial resolution varies from 0.2m to 30m per pixel. You can access dataset [here](https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBbWdLWXpBUkJsNWNhM0hOYUhJbHpwX0lYanM&cid=5C5E061130630A68&id=5C5E061130630A68%21107&parId=5C5E061130630A68%21112&o=OneUp).
 
