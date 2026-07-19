@@ -11,9 +11,6 @@ A PyTorch implementation of Single Image Super-Resolution using multiple SR mode
 <img width="1415" height="497" alt="dense_residential_441_comparison" src="https://github.com/user-attachments/assets/953f57fb-a004-47ac-b2c1-0f1c23fea371" />
 
 
-
-
-
 ## Dataset
 This project uses the NWPU-RESISC45 dataset — 31,500 RGB images (256×256), 45 classes, 700 images per class. Spatial resolution varies from 0.2m to 30m per pixel. You can access dataset [here](https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBbWdLWXpBUkJsNWNhM0hOYUhJbHpwX0lYanM&cid=5C5E061130630A68&id=5C5E061130630A68%21107&parId=5C5E061130630A68%21112&o=OneUp).
 
@@ -38,8 +35,6 @@ Models were trained for 100 epochs, which was sufficient for convergence of shal
   include the adversarial (GAN) training or real-world degradation modeling from 
   the original Real-ESRGAN paper — for consistency with the other models in this 
   comparison. 
-
-## How to Run
 
 
 ### Acknowledgements
