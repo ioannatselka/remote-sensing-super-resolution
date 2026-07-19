@@ -2,7 +2,15 @@
 
 A PyTorch implementation of Single Image Super-Resolution using multiple SR models adapted for remote sensing imagery. This project compares eight SR architectures — SRCNN, FSRCNN, VDSR, SRResNet, EDSR, RCAN, Real ESRGAN, and HAT — on satellite/aerial RGB images.
 
+
 <img width="1415" height="497" alt="airplane_416_comparison" src="https://github.com/user-attachments/assets/ec94f74a-2f04-4a4e-845a-5996367d10e3" />
+<img width="1415" height="497" alt="dense_residential_221_comparison" src="https://github.com/user-attachments/assets/4930d596-ef2a-47d5-8425-864a7175fbef" />
+<img width="1415" height="497" alt="ship_650_comparison" src="https://github.com/user-attachments/assets/b9e3851c-4a28-4130-89a2-fb98596535eb" />
+<img width="1415" height="497" alt="harbor_614_comparison" src="https://github.com/user-attachments/assets/5e279f3a-f2e4-4ccd-86f1-75125c5183cc" />
+<img width="1415" height="497" alt="dense_residential_621_comparison" src="https://github.com/user-attachments/assets/5e7414a1-73e4-4f23-90f1-79ac251191e9" />
+<img width="1415" height="497" alt="dense_residential_441_comparison" src="https://github.com/user-attachments/assets/953f57fb-a004-47ac-b2c1-0f1c23fea371" />
+
+
 
 
 
@@ -23,7 +31,13 @@ This project uses the NWPU-RESISC45 dataset — 31,500 RGB images (256×256), 45
 
 ## Project Structure
 
-Models were trained for 100 epochs, which was sufficient for convergence of shallower models.
+Models were trained for 100 epochs, which was sufficient for convergence of shallower models. All models here are trained purely for PSNR/pixel accuracy.
+
+**RealESRGAN**: This uses the RRDBNet backbone architecture from Real-ESRGAN, 
+  trained with pixel-wise (MSE) loss on bicubic-downsampled pairs. It does not 
+  include the adversarial (GAN) training or real-world degradation modeling from 
+  the original Real-ESRGAN paper — for consistency with the other models in this 
+  comparison. 
 
 ## How to Run
 
