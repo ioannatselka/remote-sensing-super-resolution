@@ -1,0 +1,26 @@
+{
+    "model": "srcnn",
+    "mode": "train",
+    "seed": 42,
+    "train": {
+        "n_epochs": 100,
+        "learning_rate": 0.0001,
+        "loss_function": "MSE",
+        "val_freq": 1,
+        "save_checkpoint_freq": -1,
+        "print_freq": 10
+    },
+    "datasets": {
+        "train_json": "train_images.json",
+        "val_json": "val_images.json",
+        "test_json": "test_images.json",
+        "batch_size": 32,
+        "num_workers": 4,
+        "hr_normalization": "neg1_1",
+        "upscale_lr": false
+    },
+    "paths": {
+        "checkpoints": "checkpoints",
+        "results": "results"
+    }
+}
